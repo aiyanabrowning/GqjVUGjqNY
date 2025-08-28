@@ -1,0 +1,13 @@
+```python
+import random
+
+num_list = [random.randint(1, 100) for _ in range(10)]
+
+even_nums = [num for num in num_list if num % 2 == 0]
+
+total_even = sum(even_nums)
+
+print(f"List of random numbers: {num_list}")
+print(f"Even numbers: {even_nums}")
+print(f"Total sum of even numbers: {total_even}")
+```
